@@ -24,6 +24,10 @@ A free Claude skill that writes professional emails and replies to the messages 
 
 Read each draft before you send it. Check your company's rules before pasting confidential mail.
 
+## Privacy
+
+The author collects no data. See the [Privacy Policy](PRIVACY.md).
+
 ## License
 
 [MIT](LICENSE)

@@ -7,5 +7,6 @@
   "homepage": "https://github.com/waghmarepb/email-reply-expert",
   "repository": "https://github.com/waghmarepb/email-reply-expert",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/waghmarepb/email-reply-expert/blob/main/PRIVACY.md",
   "keywords": ["email", "reply", "writing", "business"]
 }
