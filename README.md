@@ -5,7 +5,7 @@ A free Claude skill that writes professional emails and replies to the messages 
 ## Install
 
 - **Claude app or claude.ai:** download [email-reply-expert.skill](https://github.com/waghmarepb/email-reply-expert/releases/latest/download/email-reply-expert.skill) and upload it in the Skills settings.
-- **Claude Code:** copy the `email-reply-expert` folder to `~/.claude/skills/`.
+- **Claude Code:** copy the `skills/email-reply-expert` folder to `~/.claude/skills/`.
 
 ## Try it
 

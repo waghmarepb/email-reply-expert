@@ -1,0 +1,11 @@
+{
+  "name": "email-reply-expert",
+  "displayName": "Email & Reply Expert",
+  "version": "1.0.0",
+  "description": "Writes professional emails and replies to received messages, for any email provider including business mail.",
+  "author": { "name": "Pradip Waghmare", "url": "https://github.com/waghmarepb" },
+  "homepage": "https://github.com/waghmarepb/email-reply-expert",
+  "repository": "https://github.com/waghmarepb/email-reply-expert",
+  "license": "MIT",
+  "keywords": ["email", "reply", "writing", "business"]
+}
